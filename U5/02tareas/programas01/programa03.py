@@ -74,10 +74,8 @@ def main():
     del animal.peso
     print("Peso eliminado.")
 
-    try:
-        print("Intentando mostrar peso:", animal.peso)
-    except AttributeError as error:
-        print("Error al mostrar peso tras eliminarlo:", error)
+    print("Intentando mostrar peso:", animal.peso)
+
 
 
 if __name__ == "__main__":
