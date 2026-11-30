@@ -24,6 +24,7 @@ class Persona:
     def es_mayor_de_edad(edad):
         return edad >= 18
 
+
 # Antes de ejecutar, explica por qué es_mayor_de_edad() no necesita acceder
 # ni a una instancia concreta ni a la propia clase.
 alumna = Persona("Ana", 20, "argentina")
