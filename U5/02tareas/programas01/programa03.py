@@ -1,8 +1,8 @@
 class Animal:
     def __init__(self, nombre, especie, edad, id_chip, peso):
-        self.__nombre = nombre
-        self.__especie = especie
-        self.__edad = edad
+        self.nombre = nombre
+        self.especie = especie
+        self.edad = edad
         self.__id_chip = id_chip
         self.__peso = peso
 
@@ -41,7 +41,7 @@ class Animal:
     @peso.deleter
     def peso(self):
         del self.__peso
-    
+
     # MÉTODOS
     def saludar(self):
         print(f"Soy un {self.especie} llamado {self.nombre} y tengo {self.edad}")
@@ -75,7 +75,6 @@ def main():
     print("Peso eliminado.")
 
     print("Intentando mostrar peso:", animal.peso)
-
 
 
 if __name__ == "__main__":
